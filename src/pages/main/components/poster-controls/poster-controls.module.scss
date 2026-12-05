@@ -84,3 +84,26 @@
     color: var(--border-dark-color);
   }
 }
+
+@media (max-width: 768px) {
+  .calendar {
+    flex-direction: column; /* Элементы встают друг под другом */
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .month_title {
+    font-size: 24px; /* Уменьшаем заголовок */
+  }
+
+  .dates_scroll {
+    width: 100%; /* Календарь на всю ширину */
+    padding-bottom: 10px;
+  }
+
+  .other_date_btn {
+    width: 100%; /* Кнопка на всю ширину */
+    text-align: center;
+    justify-content: center;
+  }
+}

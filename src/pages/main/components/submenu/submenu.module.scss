@@ -3,7 +3,7 @@
   display: flex;
   justify-content: center;
   padding: 15px 0;
-  background-color: transparent; /* Или легкий фон, если нужно */
+  background-color: transparent;
   margin-bottom: 20px;
 
   &__list {
@@ -34,9 +34,8 @@
       background-color: var(--border-light-color);
     }
 
-    /* Активный пункт (выделяется желтым) */
     &.active {
-      background-color: var(--border-light-color); /* Ваш желтый/оранжевый */
+      background-color: var(--border-light-color);
       border-color: var(--border-color);
       color: var(--border-dark-color);
     }

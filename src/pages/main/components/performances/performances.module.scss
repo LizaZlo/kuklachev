@@ -8,3 +8,10 @@
 .actions { display: flex; gap: 10px; justify-content: center;}
 .btn_outline { background: transparent; border: 1px solid var(--border-color); padding: 6px 12px; border-radius: 50px; font-size: 12px; cursor: pointer; }
 .btn_solid { background: var(--accent-color); color: var(--text-white-color); border: none; padding: 6px 12px; border-radius: 50px; font-size: 12px; cursor: pointer; }
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr !important; /* !important принудительно меняет сетку на одну колонку */
+    gap: 20px;
+  }
+}

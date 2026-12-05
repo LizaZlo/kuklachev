@@ -24,7 +24,6 @@
   padding-bottom: 20px;
 }
 
-/* Верхняя секция: текст + картинки */
 .top_section {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -71,7 +70,6 @@
   box-shadow: 0 4px 15px rgba(0,0,0,0.1);
 }
 
-/* Средняя секция: фото + таблица */
 .middle_section {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -131,7 +129,6 @@
   }
 }
 
-/* Секция бронирования */
 .booking_section {
   display: flex;
   justify-content: space-between;
@@ -168,6 +165,36 @@
 }
 
 .img_cat {
-  width: 250px; /* Размер котика */
+  width: 250px;
   height: auto;
+}
+
+@media (max-width: 768px) {
+  .booking_section {
+    flex-direction: column; /* Текст и кот друг под другом */
+    align-items: center;
+    gap: 20px;
+  }
+
+  .img_cat {
+    position: static; /* Убираем абсолютное позиционирование */
+    width: 120px;
+    margin-top: 20px;
+  }
+
+  .top_section {
+    grid-template-columns: 1fr; /* Текст и картинки друг под другом */
+    gap: 20px;
+  }
+  
+  .image_col {
+    flex-direction: row; /* Картинки встают в ряд */
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .img_tree, .img_tree_small {
+    width: 45%; /* Картинки становятся маленькими и встают рядом */
+    margin-top: 0;
+  }
 }

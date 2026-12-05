@@ -101,8 +101,40 @@
   }
 
   &__btn_solid {
-    background-color: var(--accent-color); /* Оранжевая кнопка */
+    background-color: var(--accent-color);
     border: none;
     color: var(--text-white-color);
+  }
+}
+
+@media (max-width: 768px) {
+  .card {
+    grid-template-columns: 1fr; /* Все элементы в одну колонку */
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .card__date_block {
+    flex-direction: row; /* Дата и месяц в одну строку */
+    justify-content: flex-start;
+    gap: 10px;
+    align-items: center;
+  }
+  
+  .card__date {
+    font-size: 32px;
+  }
+
+  .card__image_wrapper {
+    height: 200px; /* Картинка на всю ширину */
+  }
+
+  .card__actions {
+    flex-direction: column; /* Кнопки друг под другом */
+    gap: 8px;
+  }
+  
+  .card__btn_solid, .card__btn_outline {
+    width: 100%;
   }
 }

@@ -5,22 +5,19 @@
   margin-top: 60px;
 }
 
-/* Обертка для сетки и стрелки */
 .tours__wrapper {
   display: flex;
   align-items: center;
   gap: 20px;
 }
 
-/* Сетка для двух карточек */
 .tours__grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 24px;
-  flex: 1; /* Занимает всё место, оставляя немного для стрелки */
+  flex: 1;
 }
 
-/* Карточка артиста */
 .card {
   background-color: var(--accent-light-color);
   border-radius: 20px;
@@ -47,15 +44,13 @@
     gap: 16px;
   }
 
-  /* Одно событие внутри карточки */
   &__event {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-bottom: 1px solid rgba(0, 0, 0, 0.05); /* Легкая линия-разделитель */
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
     padding-bottom: 16px;
 
-    /* Убираем линию у последнего события */
     &:last-child {
       border-bottom: none;
       padding-bottom: 0;
@@ -93,7 +88,7 @@
     font-size: 12px;
     font-weight: 600;
     cursor: pointer;
-    white-space: nowrap; /* Чтобы текст не переносился на новую строку */
+    white-space: nowrap;
     transition: opacity 0.3s ease;
 
     &:hover {
@@ -102,24 +97,39 @@
   }
 }
 
-/* Круглая кнопка со стрелкой */
 .arrow_btn {
   width: 56px;
   height: 56px;
   border-radius: 50%;
-  border: 2px solid var(--border-color); /* Желтоватая рамка */
+  border: 2px solid var(--border-color);
   background-color: transparent;
   display: flex;
   justify-content: center;
   align-items: center;
   cursor: pointer;
-  color: var(--border-color); /* Цвет стрелки */
-  flex-shrink: 0; /* Запрещает кнопке сжиматься */
+  color: var(--border-color);
+  flex-shrink: 0;
   transition: all 0.3s ease;
 
   &:hover {
     background-color: var(--accent-light-color);
     border-color: var(--accent-color);
     color: var(--accent-color);
+  }
+}
+
+@media (max-width: 768px) {
+  .tours__wrapper {
+    flex-direction: column; /* Стрелка уходит вниз */
+  }
+  
+  .tours__grid {
+    grid-template-columns: 1fr; /* Карточки в одну колонку */
+  }
+
+  .card__event {
+    flex-direction: column; /* Дата и кнопка друг под другом */
+    align-items: flex-start;
+    gap: 10px;
   }
 }

@@ -6,3 +6,15 @@
 .stat_box { background: var(--accent-color); color: var(--text-white-color); padding: 15px; border-radius: 20px; text-align: center; }
 .stat_box h4 { font-size: 24px; margin: 0 0 5px 0; }
 .stat_box p { font-size: 12px; margin: 0; }
+
+@media (max-width: 768px) {
+  .content_wrapper {
+    grid-template-columns: 1fr; /* Текст и картинка друг под другом */
+    gap: 20px;
+  }
+
+  .stats {
+    grid-template-columns: 1fr; /* Оранжевые блоки в одну колонку */
+    gap: 15px;
+  }
+}

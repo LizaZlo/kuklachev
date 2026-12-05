@@ -67,3 +67,26 @@
     color: var(--border-dark-color);
   }
 }
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column; /* Логотип и меню встают друг под другом */
+    gap: 15px;
+    padding: 10px var(--container-padding);
+  }
+
+  .header__list {
+    flex-wrap: wrap; /* Пункты меню переносятся на новую строку */
+    justify-content: center;
+    gap: 6px;
+  }
+
+  .header__item {
+    font-size: 11px;
+    padding: 6px 12px;
+  }
+
+  .header__gerb {
+    height: 50px; /* Уменьшаем герб */
+  }
+}
